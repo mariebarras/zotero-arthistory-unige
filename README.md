@@ -1,18 +1,10 @@
-# Histoire de l'art UNIGE — Zotero CSL Style
+# Histoire de l'art UNIGE — Style de citation Zotero (CSL)
 
-A Zotero citation style (.csl) for the redactional norms of the Art History Unit at the University of Geneva (Unité d'Histoire de l'Art, Faculté des Lettres, UNIGE).
+Un style de citation Zotero (.csl) basé sur les normes rédactionnelles de l'Unité d'Histoire de l'Art de l'Université de Genève (UNIGE) : https://www.unige.ch/lettres/armus/unites/istar/ressources/docutiles 
 
-Based on the official document released by the Unité d'Histoire de l'art de l'Université de Genève : https://www.unige.ch/lettres/armus/unites/istar/ressources/docutiles 
+## Installation
+Dans Zotero : Édition → Préférences → Citer → [+] → sélectionner le fichier .csl
 
-## Features
-- Footnote-based citation system (author-date on second occurrence)
-- French guillemets « » for article and chapter titles
-- Italic formatting for book and journal titles
-- Supports: books, journal articles, book chapters, encyclopedia entries, edited volumes, and webpages
-- Bibliography sorted alphabetically by author, then chronologically
-
-## Usage
-In Zotero: Edit → Preferences → Cite → [+] → select the .csl file
-
-## Note
-Vibe-coded with Claude (Anthropic) based on the official UNIGE Art History redactional guidelines PDF. Use as a starting point and verify output against the official norms — CSL has limitations for edge cases (exhibition catalogues, archive sources, etc.).
+## Remarque
+Vibe codé avec Claude à partir du PDF des normes rédactionnelles officielles de l'Unité d'Histoire de l'Art UNIGE. 
+À utiliser comme point de départ et à vérifier par rapport aux normes officielles — le format CSL a des limites pour certains cas particuliers (catalogues d'exposition, sources d'archives, etc.).
